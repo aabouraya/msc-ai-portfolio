@@ -12,4 +12,6 @@ title: Home
 
 **[Intelligent Agents e-Portfolio →]({{ '/modules/intelligent-agents/' | relative_url }})**
 
+**[Machine Learning e-Portfolio →]({{ '/modules/machine-learning/' | relative_url }})**
+
 </div>
