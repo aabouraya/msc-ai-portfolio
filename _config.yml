@@ -34,7 +34,6 @@ exclude:
   - about.md
   - skills.md
   - modules/index.md
-  - modules/machine-learning
   - modules/knowledge-representation-and-reasoning
   - modules/research-methods-and-professional-practice
 
@@ -48,3 +47,5 @@ defaults:
 nav:
   - title: Intelligent Agents
     url: /modules/intelligent-agents/
+  - title: Machine Learning
+    url: /modules/machine-learning/

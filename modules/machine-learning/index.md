@@ -11,10 +11,12 @@ summary: >-
 ---
 {%- assign mod = site.data.modules | where: "slug", "machine-learning" | first -%}
 
-<div class="todo" markdown="1">
-This module has not started yet. The learning outcomes and required artefacts
-are recorded below so that work can be filed against them from the first unit.
-</div>
+<ul class="cards">
+  <li class="card">
+    <h3><a href="formative-activities/">Formative activities</a></h3>
+    <p>Correlation and regression experiments.</p>
+  </li>
+</ul>
 
 ## Learning outcomes
 
@@ -35,7 +37,21 @@ are recorded below so that work can be filed against them from the first unit.
 | Professional skills matrix and action plan (PDP) | – |
 | Other artefacts, mapped to the learning outcomes | varies |
 
+## Artefact index
+
+| Artefact | Evidences |
+| --- | --- |
+| [Unit 3: correlation and regression experiments](formative-activities/#1-correlation-and-regression-unit-3) | LO1, LO2 |
+
 ## Skills targeted in this module
 
 {% for skill in mod.skills %}- {{ skill }}
 {% endfor %}
+
+<div class="ack">
+  <p class="ack-title">AI Acknowledgement</p>
+  <p>This e-portfolio and all linked artifact pages were proofread, refined, and
+  formatted with the assistance of Grammarly and Claude. All analyses,
+  interpretations, conclusions, and recommendations represent my own independent
+  work.</p>
+</div>
