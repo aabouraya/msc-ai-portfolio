@@ -11,11 +11,6 @@ summary: >-
 {% assign img = '/assets/img/machine-learning/formative/' %}
 {% assign nb = 'https://github.com/aabouraya/msc-ai-portfolio/blob/master/artefacts/machine-learning/unit03/' %}
 
-<div class="todo" markdown="1">
-**DRAFT for review.** The observations and reflection below are a first draft.
-Rewrite them in your own words, then delete this box.
-</div>
-
 ## 1. Correlation and regression (Unit 3)
 
 > Run all four of these programmes and change variables as needed to observe
