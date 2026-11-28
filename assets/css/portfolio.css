@@ -270,6 +270,8 @@ main .shots--five .shot img { height: 9rem; }
   gap: 1rem;
   grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
 }
+/* Undo the list-item spacing from `main li + li`, which misaligns grid rows. */
+.cards > li + li { margin-top: 0; }
 .card {
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -415,3 +417,59 @@ main blockquote {
 }
 .ack p:last-child { margin: 0; font-size: .92rem; }
 .prose > .ack { grid-column: 1 / -1; margin: 1.5rem 0 0; }
+
+/* ---------- Home page ---------- */
+
+.hero--home {
+  padding: 2.5rem 0 2.25rem;
+  border-bottom: 0;
+  margin-bottom: 1rem;
+}
+.hero--home h1 { font-size: 2.6rem; line-height: 1.15; }
+.eyebrow {
+  margin: 0 0 .6rem;
+  font-size: .8rem;
+  font-weight: 650;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.hero-intro {
+  max-width: var(--measure);
+  margin: 1.1rem 0 0;
+  font-size: 1.05rem;
+}
+.section-title {
+  margin: 0 0 .25rem;
+  font-size: .85rem;
+  font-weight: 650;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.cards--modules { grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); margin-top: .75rem; }
+.card--module {
+  display: flex;
+  flex-direction: column;
+  border-top: 3px solid var(--accent);
+  transition: border-color .15s, box-shadow .15s, transform .15s;
+}
+.card--module.card--completed { border-top-color: var(--ok); }
+.card--module:hover { box-shadow: 0 4px 14px rgba(0, 0, 0, .08); transform: translateY(-2px); }
+.card--module .meta { margin: 0 0 .6rem; }
+.card--module h3 { font-size: 1.25rem; margin-bottom: .4rem; }
+.card--module .card-summary { flex: 1; margin: 0 0 1rem; font-size: .95rem; color: var(--text-muted); }
+.card--module p.card-link { margin: 0; font-size: .95rem; font-weight: 600; color: inherit; }
+.card-link a { text-decoration: none; }
+.card-link a:hover { text-decoration: underline; }
+
+.upcoming { margin: 1.5rem 0 0; font-size: .92rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card--module, .card--module:hover { transition: none; transform: none; }
+}
+@media (max-width: 44rem) {
+  .hero--home { padding-top: 1.5rem; }
+  .hero--home h1 { font-size: 2rem; }
+}
