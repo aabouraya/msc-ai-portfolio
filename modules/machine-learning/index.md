@@ -14,7 +14,7 @@ summary: >-
 <ul class="cards">
   <li class="card">
     <h3><a href="formative-activities/">Formative activities</a></h3>
-    <p>Correlation and regression experiments.</p>
+    <p>Correlation and regression experiments; Jaccard distance.</p>
   </li>
 </ul>
 
@@ -42,6 +42,7 @@ summary: >-
 | Artefact | Evidences |
 | --- | --- |
 | [Unit 3: correlation and regression experiments](formative-activities/#1-correlation-and-regression-unit-3) | LO1, LO2 |
+| [Jaccard distance calculations](formative-activities/#2-jaccard-distance) | LO1, LO2 |
 
 ## Skills targeted in this module
 

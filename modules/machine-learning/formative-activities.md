@@ -104,3 +104,32 @@ emissions or road safety could then rest on a number that only looks rigorous.
 From now on I will plot the data before fitting anything, state the training
 range alongside each prediction, and judge a model on held-out data rather than
 on how well it fits the points it learned from.
+
+## 2. Jaccard distance
+
+> Calculate the Jaccard distance for (Jack, Mary), (Jack, Jim) and (Jim, Mary).
+
+| Name | Gender | Fever | Cough | Test-1 | Test-2 | Test-3 | Test-4 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Jack | M | Y | N | P | N | N | A |
+| Mary | F | Y | N | P | A | P | N |
+| Jim | M | Y | P | N | N | N | A |
+
+Gender is symmetric, so I left it out. The other attributes are asymmetric: I
+coded Y and P as 1, and N and A (read as *absent*) as 0. Jaccard ignores
+shared 0s: **d = (r + s) / (q + r + s)** · [script](https://github.com/aabouraya/msc-ai-portfolio/blob/master/artefacts/machine-learning/jaccard/jaccard.py)
+
+| Pair | q | r | s | Distance |
+| --- | --- | --- | --- | --- |
+| (Jack, Mary) | 2 | 0 | 1 | **0.33** |
+| (Jack, Jim) | 1 | 1 | 1 | **0.67** |
+| (Jim, Mary) | 1 | 1 | 2 | **0.75** |
+
+Jack and Mary are the most similar; Jim and Mary the least.
+
+**Reflection.** The task never defines A. If I code it as positive instead, the
+distances become 0.60, 0.50 and 0.83, and Jack's nearest neighbour switches
+from Mary to Jim. The formula is trivial; the coding decisions are what decide
+the result (LO2). In a clinical setting, a silently guessed code could put a
+patient in the wrong group, so I would record the assumption and confirm it
+with the data owner (LO1).
